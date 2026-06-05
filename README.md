@@ -55,3 +55,7 @@ Para compilação como um binário:
 python build.py
 ```
 *(Ou através da invocação estrita usando o AutoMail.spec gerado).*
+![alt text](<Tela Principal.jpeg>)
+![alt text](<Tela Principal-1.jpeg>)
+![alt text](<Compondo E-mails.jpeg>)
+![alt text](<Log de Envios.jpeg>)

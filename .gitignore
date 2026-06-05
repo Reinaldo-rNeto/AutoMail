@@ -1,0 +1,21 @@
+# Ambientes virtuais
+venv/
+.venv/
+env/
+
+# Arquivos de cache do Python
+__pycache__/
+*.pyc
+
+# Logs e IDEs
+*.log
+.vscode/
+.idea/
+
+build/
+dist/
+*.spec
+
+*.jpeg
+*.jpg
+*.png

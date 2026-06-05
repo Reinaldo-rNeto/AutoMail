@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(cd \"c:\\\\Users\\\\kingo\\\\Documents\\\\Projeto_AutoMail\"; Get-ChildItem -Recurse -Force | Select-Object FullName | ForEach-Object { $_.FullName })",
+      "PowerShell(Get-ChildItem -Path \"c:\\\\Users\\\\kingo\\\\Documents\\\\Projeto_AutoMail\" -Recurse -Exclude build,dist,venv | Where-Object {$_.PSIsContainer -eq $false} | Select-Object FullName | Sort-Object)",
+      "Bash(python build.py)"
+    ]
+  }
+}
